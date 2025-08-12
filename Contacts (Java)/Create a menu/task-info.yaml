@@ -1,0 +1,20 @@
+type: edu
+files:
+  - name: src/contacts/Main.java
+    visible: true
+    learner_created: false
+  - name: test/ContactsTest.java
+    visible: false
+    learner_created: false
+  - name: src/contacts/Record.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/UserInterface.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/Contacts.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/learn/step/5325#comment
+status: Unchecked
+record: -1
