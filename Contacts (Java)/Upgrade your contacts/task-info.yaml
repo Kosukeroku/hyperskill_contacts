@@ -6,6 +6,36 @@ files:
   - name: test/ContactsTest.java
     visible: false
     learner_created: false
+  - name: src/contacts/Record.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/UserInterface.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/Contacts.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/PersonRecord.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/OrganizationRecord.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/Gender.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/ContactService.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/PersonContactService.java
+    visible: true
+    learner_created: true
+  - name: src/contacts/OrganizationContactService.java
+    visible: true
+    learner_created: true
 feedback_link: https://hyperskill.org/learn/step/5326#comment
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 13 Aug 2025 23:57:37 UTC"
+record: 3

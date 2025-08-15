@@ -3,22 +3,24 @@ hyperskill_project:
   ide_files: https://hyperskill.org/api/projects/43/additional-files/additional_files.json
   is_template_based: false
   use_ide: true
-update_date: "Tue, 12 Aug 2025 16:22:00 UTC"
+update_date: "Fri, 15 Aug 2025 15:17:12 UTC"
 stages:
   - id: 228
     step: 5324
     is_completed: true
   - id: 229
     step: 5325
-    is_completed: false
+    is_completed: true
   - id: 230
     step: 5326
-    is_completed: false
+    is_completed: true
   - id: 231
     step: 5327
-    is_completed: false
+    is_completed: true
 topics:
   0:
+    - title: Computer algorithms
+      theory_id: 16547
     - title: Data structures
       theory_id: 40371
     - title: Abstract and concrete data structures
@@ -235,14 +237,6 @@ topics:
       theory_id: 5155
     - title: Generics and Object
       theory_id: 3493
-    - title: The Collections framework overview
-      theory_id: 3624
-    - title: The List interface
-      theory_id: 3581
-    - title: The Set interface
-      theory_id: 3575
-    - title: Enumset
-      theory_id: 19793
     - title: Encapsulating object creation
       theory_id: 3577
     - title: Command
@@ -251,6 +245,14 @@ topics:
       theory_id: 16430
     - title: Factory method
       theory_id: 5761
+    - title: The Collections framework overview
+      theory_id: 3624
+    - title: The List interface
+      theory_id: 3581
+    - title: The Set interface
+      theory_id: 3575
+    - title: Enumset
+      theory_id: 19793
     - title: Abstract factory
       theory_id: 17108
     - title: Abstract factory

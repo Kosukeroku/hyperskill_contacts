@@ -1,31 +1,23 @@
 package contacts;
 
-public class Record {
-    String name;
-    String surname;
+import java.io.Serializable;
+import java.time.LocalDateTime;
+
+public abstract class Record implements Serializable {
+
     String phoneNumber;
+    LocalDateTime creationTime;
+    LocalDateTime lastModificationTime;
 
-    public Record(String name, String surname, String phoneNumber) {
-        this.name = name;
-        this.surname = surname;
+    public Record(String phoneNumber) {
         this.phoneNumber = phoneNumber;
+        this.creationTime = LocalDateTime.now();
+        this.lastModificationTime = LocalDateTime.now();
     }
 
-    public String getName() {
-        return name;
-    }
+    public abstract String appendedValues();
 
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public String getSurname() {
-        return surname;
-    }
-
-    public void setSurname(String surname) {
-        this.surname = surname;
-    }
+    public abstract void printAllInfo();
 
     public String getPhoneNumber() {
         return phoneNumber;
@@ -33,5 +25,17 @@ public class Record {
 
     public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
+    }
+
+    public LocalDateTime getCreationTime() {
+        return creationTime;
+    }
+
+    public void setLastModificationTime(LocalDateTime lastModificationTime) {
+        this.lastModificationTime = lastModificationTime;
+    }
+
+    public LocalDateTime getLastModificationTime() {
+        return lastModificationTime;
     }
 }

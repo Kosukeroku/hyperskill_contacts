@@ -1,11 +1,381 @@
 [1;31m
 Start test 1[0m
-Enter the name of the person:
-	> > John
-"Enter the surname of the person:
-
-> > Smith
-Enter the number:
-> > 1-234-567-890
+1No file specified. Starting a new contact book.
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 2[0m
+1No file specified. Starting a new contact book.
+
+@[menu] Enter action (add, list, search, count, exit): > > count
+The phone book has 0 records.
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 3[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > person
+'Enter the name of the person: > > John
++Enter the surname of the person: > > Smith
+(Enter the birthdate of the person: > > 
+Bad birth date!
+Enter the gender (M, F): > > 
+Bad gender!
+"Enter the number: > > 123 456 789
 A record created!
-,A phone book with a single record created!
+
+@[menu] Enter action (add, list, search, count, exit): > > count
+The phone has 1 record
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 4[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > person
+'Enter the name of the person: > > John
++Enter the surname of the person: > > Smith
+(Enter the birthdate of the person: > > 
+Bad birth date!
+Enter the gender (M, F): > > 
+Bad gender!
+"Enter the number: > > 123 456 789
+A record created!
+
+?[menu] Enter action (add, list, search, count, exit): > > list
+1. John Smith
+
+,[list] Enter action ([number], back): > > 1
+
+Name: John
+Surname: Smith
+Birth date: [no data]
+Gender: [no data]
+Number: 123 456 789
+-Time created: 2025-08-15T18:11:17.740892100
+/Time last edit: 2025-08-15T18:11:17.740892100
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 5[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
+,Enter the organization name: > > Pizza Shop
+"Enter the address: > > Wall St. 1
+,Enter the number: > > +0 (123) 456-789-9999
+A record created!
+
+?[menu] Enter action (add, list, search, count, exit): > > list
+1. Pizza Shop
+
+,[list] Enter action ([number], back): > > 1
+
+Organization name: Pizza Shop
+Address: Wall St. 1
+Number: +0 (123) 456-789-9999
+-Time created: 2025-08-15T18:11:17.754895100
+/Time last edit: 2025-08-15T18:11:17.754895100
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 6[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > person
+'Enter the name of the person: > > John
++Enter the surname of the person: > > Smith
+(Enter the birthdate of the person: > > 
+Bad birth date!
+Enter the gender (M, F): > > 
+Bad gender!
+"Enter the number: > > 123 456 789
+A record created!
+
+?[menu] Enter action (add, list, search, count, exit): > > list
+1. John Smith
+
+,[list] Enter action ([number], back): > > 1
+
+Name: John
+Surname: Smith
+Birth date: [no data]
+Gender: [no data]
+Number: 123 456 789
+-Time created: 2025-08-15T18:11:17.766897900
+/Time last edit: 2025-08-15T18:11:17.766897900
+
+.[record] Enter action (edit, delete, menu): 
+	> > edit
+;Select a field (name, surname, birth, gender, number): > 
+	> gender
+Enter the gender (M, F): > > M
+The record updated!
+
+Name: John
+Surname: Smith
+Birth date: [no data]
+Gender: M
+Number: 123 456 789
+-Time created: 2025-08-15T18:11:17.766897900
+/Time last edit: 2025-08-15T18:11:17.770898900
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > list
+1. John Smith
+
+,[list] Enter action ([number], back): > > 1
+
+Name: John
+Surname: Smith
+Birth date: [no data]
+Gender: M
+Number: 123 456 789
+-Time created: 2025-08-15T18:11:17.766897900
+/Time last edit: 2025-08-15T18:11:17.770898900
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 7[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
+,Enter the organization name: > > Pizza Shop
+"Enter the address: > > Wall St. 1
+,Enter the number: > > +0 (123) 456-789-9999
+A record created!
+
+?[menu] Enter action (add, list, search, count, exit): > > list
+1. Pizza Shop
+
+,[list] Enter action ([number], back): > > 1
+
+Organization name: Pizza Shop
+Address: Wall St. 1
+Number: +0 (123) 456-789-9999
+-Time created: 2025-08-15T18:11:17.779900900
+/Time last edit: 2025-08-15T18:11:17.779900900
+
+.[record] Enter action (edit, delete, menu): 
+	> > edit
+.Select a field (address, number): > > address
+!Enter the address: > > Wall St 2
+The record updated!
+
+Organization name: Pizza Shop
+Address: Wall St 2
+Number: +0 (123) 456-789-9999
+-Time created: 2025-08-15T18:11:17.779900900
+/Time last edit: 2025-08-15T18:11:17.786902500
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > list
+1. Pizza Shop
+
+,[list] Enter action ([number], back): > > 1
+
+Organization name: Pizza Shop
+Address: Wall St 2
+Number: +0 (123) 456-789-9999
+-Time created: 2025-08-15T18:11:17.779900900
+/Time last edit: 2025-08-15T18:11:17.786902500
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 8[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
+,Enter the organization name: > > Pizza Shop
+"Enter the address: > > Wall St. 1
+,Enter the number: > > +0 (123) 456-789-9999
+A record created!
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > person
+'Enter the name of the person: > > John
++Enter the surname of the person: > > Smith
+(Enter the birthdate of the person: > > 
+Bad birth date!
+Enter the gender (M, F): > > 
+Bad gender!
+"Enter the number: > > 123 456 789
+A record created!
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
++Enter the organization name: > > PizzaNuts
+"Enter the address: > > Wall St. 6
+,Enter the number: > > +0 (123) 456-789-9999
+A record created!
+
+A[menu] Enter action (add, list, search, count, exit): > > search
+
+Enter search query: 
+	> > pizz
+Found 2 results:
+1. Pizza Shop
+2. PizzaNuts
+
+5[search] Enter action ([number], back, again): > > 1
+
+Organization name: Pizza Shop
+Address: Wall St. 1
+Number: +0 (123) 456-789-9999
+-Time created: 2025-08-15T18:11:17.795904500
+/Time last edit: 2025-08-15T18:11:17.795904500
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 9[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
+,Enter the organization name: > > Pizza Shop
+"Enter the address: > > Wall St. 1
+,Enter the number: > > +0 (123) 456-789-9999
+A record created!
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > person
+'Enter the name of the person: > > John
++Enter the surname of the person: > > Smith
+(Enter the birthdate of the person: > > 
+Bad birth date!
+Enter the gender (M, F): > > 
+Bad gender!
+"Enter the number: > > 123 456 789
+A record created!
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
++Enter the organization name: > > PizzaNuts
+"Enter the address: > > Wall St. 6
+,Enter the number: > > +0 (123) 456-789-9999
+A record created!
+
+A[menu] Enter action (add, list, search, count, exit): > > search
+
+Enter search query: 
+> > s
+Found 3 results:
+1. Pizza Shop
+2. John Smith
+3. PizzaNuts
+
+5[search] Enter action ([number], back, again): > > 1
+
+Organization name: Pizza Shop
+Address: Wall St. 1
+Number: +0 (123) 456-789-9999
+-Time created: 2025-08-15T18:11:17.815908800
+/Time last edit: 2025-08-15T18:11:17.815908800
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
+[1;31m
+Start test 10[0m
+1No file specified. Starting a new contact book.
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
+,Enter the organization name: > > Pizza Shop
+"Enter the address: > > Wall St. 1
+,Enter the number: > > +0 (123) 456-789-9999
+A record created!
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > person
+'Enter the name of the person: > > John
++Enter the surname of the person: > > Smith
+(Enter the birthdate of the person: > > 
+Bad birth date!
+Enter the gender (M, F): > > 
+Bad gender!
+"Enter the number: > > 123 456 789
+A record created!
+
+>[menu] Enter action (add, list, search, count, exit): > > add
+
+(Enter the type (person, organization):
+> > organization
++Enter the organization name: > > PizzaNuts
+"Enter the address: > > Wall St. 6
+,Enter the number: > > +0 (123) 456-781-9999
+A record created!
+
+A[menu] Enter action (add, list, search, count, exit): > > search
+
+Enter search query: 
+> > 789
+Found 2 results:
+1. Pizza Shop
+2. John Smith
+
+5[search] Enter action ([number], back, again): > > 1
+
+Organization name: Pizza Shop
+Address: Wall St. 1
+Number: +0 (123) 456-789-9999
+-Time created: 2025-08-15T18:11:17.829912200
+/Time last edit: 2025-08-15T18:11:17.829912200
+
+.[record] Enter action (edit, delete, menu): 
+	> > menu
+
+?[menu] Enter action (add, list, search, count, exit): > > exit
